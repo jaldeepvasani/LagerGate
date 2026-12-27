@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LagerGate.Api/LagerGate.Api.csproj" />
+    <Project Path="src/LagerGate.Core/LagerGate.Core.csproj" />
+    <Project Path="src/LagerGate.Infrastructure/LagerGate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LagerGate.Tests/LagerGate.Tests.csproj" />
+  </Folder>
+</Solution>

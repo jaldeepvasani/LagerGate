@@ -1,0 +1,11 @@
+@LagerGate.Api_HostAddress = http://localhost:5204
+
+GET {{LagerGate.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LagerGate.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
